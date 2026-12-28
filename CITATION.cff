@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or research code, please cite it as below."
+title: "Hybrid Quantum-Classical Transformer for Low-Resource Financial Sentiment Analysis"
+version: 1.0.0
+date-released: 2026-12-28
+authors:
+  - family-names: "Joshi"
+    given-names: "Nandini"
+repository-code: "https://github.com"
+doi: "10.5281/zenodo.25706890"
+keywords:
+  - "Quantum Machine Learning"
+  - "Quantum Natural Language Processing"
+  - "PennyLane"
+  - "Financial Sentiment Analysis"
+license: MIT
