@@ -1,6 +1,6 @@
 # Hybrid Quantum-Classical Transformer for Low-Resource Financial Sentiment Analysis
 
-[![Open In Colab](https://google.com)](https://google.com)
+[![Open In Colab]([https://google.com](https://colab.research.google.com/drive/1rXS92D4z7wQnpjGusBFqMjKvFeauO05i#scrollTo=3grguJOCF6Sm))](https://google.com)
 [![DOI](https://zenodo.org)](https://doi.org)
 [![License: MIT](https://shields.io)](https://opensource.org)
 
